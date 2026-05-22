@@ -8,8 +8,8 @@ Este proyecto integra una interfaz gráfica táctil, herramientas de monitoreo d
 
 ## 👥 Equipo de Desarrollo
 Este proyecto fue desarrollado por estudiantes de Ingeniería en Sistemas y Computación:
-* **Andrés Goméz**
 * **Andrea Santana**
+* **Andres Goméz**
 * **Daniel Suárez**
 
 ## 🚀 Características del Sistema
