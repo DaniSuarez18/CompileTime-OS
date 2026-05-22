@@ -1,3 +1,6 @@
+<img width="1171" height="768" alt="Gemini_Generated_Image_l85plsl85plsl85p" src="https://github.com/user-attachments/assets/724a1d9c-6a31-4534-80ca-219dee6ea044" />
+
+
 # CompileTime OS 💻
 
 **CompileTime OS** es un micro-sistema operativo educativo diseñado para la placa **Arduino Uno** utilizando una pantalla **TFT Shield de 2.4 pulgadas**.
